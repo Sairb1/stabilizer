@@ -50,8 +50,6 @@ Just pick your video and stabilize it.
 ---
 
 ## 🎨 UI & Experience
-<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/c12797d9-8147-45fd-970b-910751c81a53" />
-<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/34d0068b-a262-4363-9805-641ae9538e62" />
 Designed around simplicity and a clean Android experience.
 
 - Minimal interface
@@ -59,6 +57,10 @@ Designed around simplicity and a clean Android experience.
 - Material 3 design
 - Jetpack Compose animations and components
 - Native Android Photo Picker integration
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/c12797d9-8147-45fd-970b-910751c81a53" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/34d0068b-a262-4363-9805-641ae9538e62" />
+
 
 ---
 
