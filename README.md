@@ -15,6 +15,8 @@
 <br/>
 
 **A minimal Android utility for sending videos to Google Photos for one-tap stabilization.**
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/c12797d9-8147-45fd-970b-910751c81a53" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/34d0068b-a262-4363-9805-641ae9538e62" />
 
 Made with ♥ by **[Ayan (@imnotaino)](https://t.me/imnotaino)**
 
@@ -85,17 +87,6 @@ Stabilizer is designed to do its job without collecting unnecessary data.
 - No background data collection
 
 Video selection is handled through Android's system Photo Picker.
-
----
-
-## 🛠️ Built With
-
-| Technology | Purpose |
-|---|---|
-| Kotlin | Primary programming language |
-| Jetpack Compose | Modern Android UI |
-| Material 3 | UI design system |
-| Android Photo Picker | Secure video selection |
 
 ---
 
